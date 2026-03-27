@@ -1,0 +1,10 @@
+# 🚀 사하구청 AI 상담사 프로젝트에 오신 것을 환영합니다!
+
+본 프로젝트는 사하구 주민들을 위한 AI 기반 맞춤형 민원 상담 프로토타입입니다.
+새로 합류하신 팀원분들은 아래의 문서를 순서대로 읽고 세팅을 진행해 주세요.
+
+## 📌 목차 (Table of Contents)
+1. 🛠️ [Development Guide (개발 환경 세팅 가이드)](Development-Guide)
+2. 🚨 [Troubleshooting (자주 발생하는 에러 및 해결법)](Troubleshooting)
+
+프로젝트와 관련된 아키텍처 결정 사항은 `docs/adr/` 폴더를, 주요 논의 사항은 [Discussions](../../discussions) 탭을 확인해 주세요!
