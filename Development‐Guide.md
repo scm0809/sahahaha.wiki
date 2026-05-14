@@ -20,3 +20,9 @@ pip install -r requirements.txt
 
 # 4. 환경변수 세팅
 # .env.example 파일을 복사하여 .env 파일을 만들고 OpenAI API 키를 입력하세요.
+
+---
+### 🔗 관련 문서 살펴보기
+* [🏠 메인 화면으로 돌아가기](Home)
+* [🚀 Getting Started (시작 가이드)](getting-started)
+* [🚑 Troubleshooting (문제 해결)](Troubleshooting)
