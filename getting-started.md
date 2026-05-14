@@ -27,6 +27,7 @@ source venv/bin/activate  # Windows 환경: venv\Scripts\activate
 
 # 4. 패키지 설치
 pip install -r requirements.txt
+'''
 
 ### 🔗 관련 문서 살펴보기
 * [🏠 메인 화면으로 돌아가기](Home)
