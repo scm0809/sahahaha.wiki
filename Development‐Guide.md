@@ -1,3 +1,4 @@
+> 💡 **AI 사용 안내:** 본 위키 문서의 초기 가이드라인 및 템플릿 구조는 AI 도구의 도움을 받아 정돈되었습니다.
 # 🛠️ Development Guide (개발 환경 가이드)
 
 본 문서는 로컬 환경에서 프로젝트를 실행하기 위한 세팅 가이드입니다.
@@ -20,9 +21,3 @@ pip install -r requirements.txt
 
 # 4. 환경변수 세팅
 # .env.example 파일을 복사하여 .env 파일을 만들고 OpenAI API 키를 입력하세요.
-
----
-### 🔗 관련 문서 살펴보기
-* [🏠 메인 화면으로 돌아가기](Home)
-* [🚀 Getting Started (시작 가이드)](getting-started)
-* [🚑 Troubleshooting (문제 해결)](Troubleshooting)
